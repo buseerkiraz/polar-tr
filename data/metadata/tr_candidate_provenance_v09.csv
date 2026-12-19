@@ -1,0 +1,44 @@
+item_id,category,axis,status,author_decision,independent_reviewer_decision,left_corpus_row,left_manifesto_id,left_party_id,left_election_date,left_pos,left_cmp_code,left_parent_code,left_mapping_basis,right_corpus_row,right_manifesto_id,right_party_id,right_election_date,right_pos,right_cmp_code,right_parent_code,right_mapping_basis
+TR-ME-001,market economy,economic,not_frozen,ACCEPT,,1763343,74210_201506,74210,201506,334,413,413,original_mapping,1788321,74628_201506,74628,201506,2140,401,401,original_mapping
+TR-LO-001,law and order,sociocultural,not_frozen,ACCEPT,,1763849,74210_201511,74210,201511,207,301,301,original_mapping,1815101,74712_201511,74712,201511,633,302,302,original_mapping
+TR-GME-001,gender / minorities / equality,sociocultural,not_frozen,ACCEPT,,1763061,74210_201506,74210,201506,52,607.1,607,original_mapping,1813712,74712_201506,74712,201506,2295,608.1,608,original_mapping
+TR-GME-H01,gender / minorities / equality,sociocultural,not_frozen,REJECT,,1763209,74210_201506,74210,201506,200,607.1,607,original_mapping,1795742,74628_201806,74628,201806,880,603,603,original_mapping
+TR-ME-H01,market economy,economic,not_frozen,REJECT,,1764719,74210_201806,74210,201806,318,405,405,original_mapping,1789334,74628_201506,74628,201506,3153,401,401,original_mapping
+TR-LO-002,law and order,sociocultural,not_frozen,ACCEPT,,1774410,74321_201806,74321,201806,328,201.2,201,original_mapping,1818029,74712_201806,74712,201806,297,605.1,605,original_mapping
+TR-LO-003,law and order,sociocultural,not_frozen,ACCEPT,,1774413,74321_201806,74321,201806,331,201.2,201,original_mapping,1817906,74712_201806,74712,201806,174,601.1,601,original_mapping
+TR-GME-002,gender / minorities / equality,sociocultural,not_frozen,ACCEPT,,1764026,74210_201511,74210,201511,384,607.1,607,original_mapping,1813717,74712_201506,74712,201506,2300,603,603,original_mapping
+TR-LO-H02,law and order,sociocultural,not_frozen,ACCEPT,,1764515,74210_201806,74210,201806,114,301,301,original_mapping,1798969,74628_201806,74628,201806,4107,302,302,original_mapping
+TR-ME-H02,market economy,economic,not_frozen,ACCEPT,,1764769,74210_201806,74210,201806,368,403,403,original_mapping,1788410,74628_201506,74628,201506,2229,402,402,original_mapping
+TR-GME-H02,gender / minorities / equality,sociocultural,not_frozen,ACCEPT,,1763139,74210_201506,74210,201506,130,607.1,607,original_mapping,1800495,74640_201806,74640,201806,57,608.1,608,original_mapping
+TR-ME-002,market economy,economic,not_frozen,ACCEPT,,1774959,74321_201806,74321,201806,877,413,413,original_mapping,1797485,74628_201806,74628,201806,2623,401,401,original_mapping
+TR-ME-003,market economy,economic,not_frozen,ACCEPT,,1764716,74210_201806,74210,201806,315,404,404,manual_polar_direction,1797627,74628_201806,74628,201806,2765,404,404,manual_polar_direction
+TR-ME-004,market economy,economic,not_frozen,ACCEPT,,1764742,74210_201806,74210,201806,341,404,404,manual_polar_direction,1801580,74640_201806,74640,201806,1142,401,401,original_mapping
+TR-GME-003,gender / minorities / equality,sociocultural,not_frozen,ACCEPT,,1786475,74628_201506,74628,201506,294,204,204,manual_polar_direction,1811975,74712_201506,74712,201506,558,608.1,608,original_mapping
+TR-GME-004,gender / minorities / equality,sociocultural,not_frozen,ACCEPT,,1776079,74321_201806,74321,201806,1997,503,503,original_mapping,1819637,74717_201806,74717,201806,767,603,603,original_mapping
+TR-LO-004,law and order,sociocultural,not_frozen,ACCEPT,,1763059,74210_201506,74210,201506,50,605.2,605,manual_polar_direction,1787823,74628_201506,74628,201506,1642,605.1,605,original_mapping
+TR-ME-005,market economy,economic,not_frozen,ACCEPT,,1812707,74712_201506,74712,201506,1290,414,414,manual_polar_direction,1801187,74640_201806,74640,201806,749,401,401,original_mapping
+TR-ME-006,market economy,economic,not_frozen,REJECT,,1763317,74210_201506,74210,201506,308,412,412,original_mapping,1788247,74628_201506,74628,201506,2066,414,414,original_mapping
+TR-ME-007,market economy,economic,not_frozen,REJECT,,1764723,74210_201806,74210,201806,322,404,404,manual_polar_direction,1801142,74640_201806,74640,201806,704,414,414,original_mapping
+TR-LO-005,law and order,sociocultural,not_frozen,ACCEPT,,1800563,74640_201806,74640,201806,125,202.3,202,manual_polar_direction,1817762,74712_201806,74712,201806,30,204,204,manual_polar_direction
+TR-GME-005,gender / minorities / equality,sociocultural,not_frozen,ACCEPT,,1763529,74210_201506,74210,201506,520,503,503,original_mapping,1787353,74628_201506,74628,201506,1172,603,603,original_mapping
+TR-ME-008,market economy,economic,not_frozen,ACCEPT,,1764916,74210_201806,74210,201806,515,506,506,manual_polar_direction,1786970,74628_201506,74628,201506,789,506,506,manual_polar_direction
+TR-ME-009,market economy,economic,not_frozen,REJECT,,1765078,74210_201806,74210,201806,677,201.1,201,manual_polar_direction,1800540,74640_201806,74640,201806,102,401,401,original_mapping
+TR-ME-010,market economy,economic,not_frozen,REJECT,,1764670,74210_201806,74210,201806,269,402,402,manual_polar_direction,1801350,74640_201806,74640,201806,912,402,402,original_mapping
+TR-ME-011,market economy,economic,not_frozen,REJECT,,1769013,74321_201506,74321,201506,1571,701,701,manual_polar_direction,1795012,74628_201806,74628,201806,150,303,303,manual_polar_direction
+TR-LO-006,law and order,sociocultural,not_frozen,REJECT,,1786375,74628_201506,74628,201506,194,606.1,606,manual_polar_direction,1814198,74712_201506,74712,201506,2781,605.1,605,original_mapping
+TR-LO-007,law and order,sociocultural,not_frozen,REJECT,,1764532,74210_201806,74210,201806,131,202.1,202,manual_polar_direction,1800573,74640_201806,74640,201806,135,202.1,202,manual_polar_direction
+TR-LO-008,law and order,sociocultural,not_frozen,REJECT,,1786602,74628_201506,74628,201506,421,202.1,202,manual_polar_direction,1812056,74712_201506,74712,201506,639,202.1,202,manual_polar_direction
+TR-LO-009,law and order,sociocultural,not_frozen,REJECT,,1800543,74640_201806,74640,201806,105,201.1,201,original_mapping,1795505,74628_201806,74628,201806,643,605.1,605,original_mapping
+TR-GME-006,gender / minorities / equality,sociocultural,not_frozen,REJECT,,1775322,74321_201806,74321,201806,1240,607.1,607,original_mapping,1813909,74712_201506,74712,201506,2492,607.1,607,manual_polar_direction
+TR-GME-007,gender / minorities / equality,sociocultural,not_frozen,ACCEPT,,1819201,74717_201806,74717,201806,331,607.1,607,original_mapping,1815096,74712_201511,74712,201511,628,608.1,608,original_mapping
+TR-GME-008,gender / minorities / equality,sociocultural,not_frozen,REJECT,,1764920,74210_201806,74210,201806,519,506,506,manual_polar_direction,1795568,74628_201806,74628,201806,706,506,506,manual_polar_direction
+TR-GME-009,gender / minorities / equality,sociocultural,not_frozen,ACCEPT,,1764618,74210_201806,74210,201806,217,201.2,201,manual_polar_direction,1801030,74640_201806,74640,201806,592,601.2,601,manual_polar_direction
+TR-ME-012,market economy,economic,not_frozen,ACCEPT,,1764712,74210_201806,74210,201806,311,404,404,manual_polar_direction,1801262,74640_201806,74640,201806,824,412,412,manual_polar_direction
+TR-LO-010,law and order,sociocultural,not_frozen,REJECT,,1815390,74712_201511,74712,201511,922,301,301,original_mapping,1793998,74628_201511,74628,201511,3552,302,302,original_mapping
+TR-LO-011,law and order,sociocultural,not_frozen,REJECT,,1763960,74210_201511,74210,201511,318,202.1,202,manual_polar_direction,1771046,74321_201511,74321,201511,501,605.1,605,original_mapping
+TR-ME-013,market economy,economic,not_frozen,REJECT,,1764896,74210_201806,74210,201806,495,504,504,manual_polar_direction,1796036,74628_201806,74628,201806,1174,504,504,manual_polar_direction
+TR-LO-012,law and order,sociocultural,not_frozen,ACCEPT,,1776722,74325_201106,74325,201106,97,201,201,original_mapping,1808642,74712_201106,74712,201106,469,201,201,manual_polar_direction
+TR-LO-013,law and order,sociocultural,not_frozen,ACCEPT,,1766628,74321_201106,74321,201106,1408,506,506,manual_polar_direction,1783959,74628_201106,74628,201106,2291,506,506,manual_polar_direction
+TR-LO-014,law and order,sociocultural,not_frozen,REJECT,,1776700,74325_201106,74325,201106,75,105,105,manual_polar_direction,1811126,74712_201106,74712,201106,2953,605,605,original_mapping
+TR-ME-014,market economy,economic,not_frozen,REJECT,,1767184,74321_201106,74321,201106,1964,413,413,original_mapping,1782641,74628_201106,74628,201106,973,401,401,original_mapping
+TR-ME-015,market economy,economic,not_frozen,ACCEPT,,1776856,74325_201106,74325,201106,231,404,404,manual_polar_direction,1809754,74712_201106,74712,201106,1581,401,401,original_mapping

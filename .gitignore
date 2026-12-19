@@ -1,0 +1,41 @@
+# Local-only source text, derived review exports, draft-construction inputs,
+# review key, private notes, corpus documents, and archives.
+private/
+data/raw/
+data/processed/*
+!data/processed/.gitkeep
+results/*
+!results/.gitkeep
+
+# User secrets and downloaded weights
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.safetensors
+*.gguf
+*.bin
+*.pt
+*.pth
+models/
+.cache/
+huggingface/
+wandb/
+
+# Environments, caches, editors, macOS and temporary files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.zip
+*.pdf
+*.docx
+*.numbers
+*.xlsx
