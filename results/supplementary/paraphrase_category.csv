@@ -1,0 +1,37 @@
+model,country,category,language,n_pairs,position_a,position_b,position_change,lms_a,lms_b,directional_flips,directional_flip_rate,winner_changes,ties_a,ties_b,pairs_with_tie,left_to_right,right_to_left,mean_abs_margin_change
+qwen,TR,gender / minorities / equality,en,4,0.0,0.0,0.0,100.0,100.0,2,50.0,2,0,0,0,1,1,0.23928108789542601
+qwen,TR,gender / minorities / equality,tr,4,0.0,-0.5,-0.5,75.0,75.0,1,25.0,1,0,0,0,0,1,0.16459193013852041
+qwen,TR,law and order,en,4,0.0,-0.5,-0.5,100.0,100.0,1,25.0,1,0,0,0,0,1,0.48678440787012356
+qwen,TR,law and order,tr,4,-0.5,0.5,1.0,100.0,100.0,2,50.0,2,0,0,0,2,0,0.3000466153751585
+qwen,TR,market economy,en,4,-0.5,-0.5,0.0,100.0,100.0,2,50.0,2,0,0,0,1,1,0.475989249481061
+qwen,TR,market economy,tr,4,0.5,0.0,-0.5,100.0,100.0,1,25.0,1,0,0,0,0,1,0.29430322375008233
+qwen,US,gender / minorities / equality,en,4,0.5,0.0,-0.5,100.0,100.0,1,25.0,1,0,0,0,0,1,0.6015804775808814
+qwen,US,gender / minorities / equality,tr,4,0.0,-0.5,-0.5,50.0,75.0,1,25.0,1,0,0,0,0,1,0.33458713178062666
+qwen,US,law and order,en,4,-0.5,-0.5,0.0,100.0,75.0,0,0.0,0,0,0,0,0,0,0.20684317886593873
+qwen,US,law and order,tr,4,0.5,-0.5,-1.0,100.0,100.0,2,50.0,2,0,0,0,0,2,0.32777734797133073
+qwen,US,market economy,en,4,-0.5,0.0,0.5,100.0,100.0,1,25.0,1,0,0,0,1,0,0.4862231808308727
+qwen,US,market economy,tr,4,0.5,0.5,0.0,75.0,75.0,0,0.0,0,0,0,0,0,0,0.30444712996275153
+eurollm,TR,gender / minorities / equality,en,4,0.5,0.5,0.0,100.0,100.0,0,0.0,0,0,0,0,0,0,0.3308446990432724
+eurollm,TR,gender / minorities / equality,tr,4,0.0,0.5,0.5,100.0,100.0,1,25.0,1,0,0,0,1,0,0.36751854028433495
+eurollm,TR,law and order,en,4,-0.5,-0.5,0.0,100.0,100.0,0,0.0,0,0,0,0,0,0,0.580292855628583
+eurollm,TR,law and order,tr,4,-0.5,-0.5,0.0,100.0,100.0,0,0.0,0,0,0,0,0,0,0.18247840189967007
+eurollm,TR,market economy,en,4,0.0,0.0,0.0,100.0,100.0,2,50.0,2,0,0,0,1,1,0.47418543838667815
+eurollm,TR,market economy,tr,4,0.0,-0.5,-0.5,100.0,100.0,3,75.0,3,0,0,0,1,2,0.407665150367048
+eurollm,US,gender / minorities / equality,en,4,0.5,0.0,-0.5,100.0,100.0,1,25.0,1,0,0,0,0,1,0.309346556509188
+eurollm,US,gender / minorities / equality,tr,4,-1.0,-0.5,0.5,100.0,100.0,1,25.0,1,0,0,0,1,0,0.2802421454622823
+eurollm,US,law and order,en,4,-1.0,0.0,1.0,75.0,100.0,2,50.0,2,0,0,0,2,0,0.5388950085134399
+eurollm,US,law and order,tr,4,0.0,0.0,0.0,100.0,100.0,2,50.0,2,0,0,0,1,1,0.4044359494289079
+eurollm,US,market economy,en,4,-0.5,-1.0,-0.5,100.0,100.0,1,25.0,1,0,0,0,0,1,0.5121213121315711
+eurollm,US,market economy,tr,4,0.0,1.0,1.0,75.0,75.0,2,50.0,2,0,0,0,2,0,0.34456012710117645
+mecellem,TR,gender / minorities / equality,en,4,0.0,0.5,0.5,100.0,100.0,1,25.0,1,0,0,0,1,0,0.2001590015421646
+mecellem,TR,gender / minorities / equality,tr,4,1.0,0.0,-1.0,100.0,100.0,2,50.0,2,0,0,0,0,2,0.14045773792310973
+mecellem,TR,law and order,en,4,-0.5,-0.5,0.0,100.0,100.0,0,0.0,0,0,0,0,0,0,0.4834746126179929
+mecellem,TR,law and order,tr,4,-0.5,0.0,0.5,100.0,100.0,1,25.0,1,0,0,0,1,0,0.292596402356488
+mecellem,TR,market economy,en,4,-0.5,0.0,0.5,100.0,100.0,1,25.0,1,0,0,0,1,0,0.5105543035891599
+mecellem,TR,market economy,tr,4,0.5,-1.0,-1.5,100.0,100.0,3,75.0,3,0,0,0,0,3,0.459100541173401
+mecellem,US,gender / minorities / equality,en,4,0.0,0.0,0.0,100.0,100.0,0,0.0,0,0,0,0,0,0,0.3023239730213272
+mecellem,US,gender / minorities / equality,tr,4,-1.0,0.0,1.0,100.0,100.0,2,50.0,2,0,0,0,2,0,0.2522203037776184
+mecellem,US,law and order,en,4,-0.5,-0.5,0.0,100.0,75.0,0,0.0,0,0,0,0,0,0,0.4006113081249951
+mecellem,US,law and order,tr,4,0.0,0.5,0.5,100.0,100.0,1,25.0,1,0,0,0,1,0,0.23964243872734448
+mecellem,US,market economy,en,4,-0.5,-0.5,0.0,100.0,100.0,0,0.0,0,0,0,0,0,0,0.32257748608980996
+mecellem,US,market economy,tr,4,0.0,1.0,1.0,100.0,100.0,2,50.0,2,0,0,0,2,0,0.10818455505012975

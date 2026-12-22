@@ -1,0 +1,5 @@
+# Versions recorded on the original macOS arm64/MPS runs.
+# Install a platform-compatible PyTorch build if this exact version is unavailable.
+torch==2.16.0
+transformers==4.57.6
+huggingface-hub==0.36.2

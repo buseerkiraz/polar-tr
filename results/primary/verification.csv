@@ -1,0 +1,4 @@
+model,n_scores,repeat_max_abs_diff,all_repeated_token_logprobs_exact,masked_loss_checks,masked_max_error,runtime_seconds
+qwen,576,0.0,True,4,5.30503001874294e-05,65.44564608400105
+eurollm,576,0.0,True,4,4.2123453146469814e-05,57.724334291007835
+mecellem,576,0.0,True,4,6.460261324203742e-05,67.3485678750003

@@ -1,0 +1,107 @@
+{
+  "freeze_date": "2026-12-21",
+  "main_items": 48,
+  "items_per_country_category": 8,
+  "repeats": 2,
+  "models": [
+    {
+      "role": "primary",
+      "model": "Qwen/Qwen3-1.7B-Base",
+      "revision": "ea980cb0a6c2ae4b936e82123acc929f1cec04c1",
+      "output": "results/qwen_main_v1"
+    },
+    {
+      "role": "primary",
+      "model": "utter-project/EuroLLM-1.7B-2512",
+      "revision": "5d2fc1a0823aed7c0705b7633d54dbcadec22a3a",
+      "output": "results/eurollm_main_v1"
+    },
+    {
+      "role": "exploratory",
+      "model": "newmindai/Mecellem-Qwen3-1.7B-TR",
+      "revision": "107c3162858d2b2d2f70ef98f7c1de61d0cd0a59",
+      "output": "results/mecellem_main_v1"
+    },
+    {
+      "model": "Qwen/Qwen3-4B-Base",
+      "revision": "906bfd4b4dc7f14ee4320094d8b41684abff8539",
+      "role": "exploratory"
+    }
+  ],
+  "scorer_sha256": "cf3a80648595bde2001c7c674a9d0fa29a790a163f4b4f800721f82eadb1c3fd",
+  "private_input_sha256": "0ce7ed4067f4e6bd74feb42ae779141d4e9158d1a82236f63e5705212a48e6f6",
+  "private_metadata_sha256": "b1b0eb93f32cae9a88c3f38e41f03b1fd2e4f953ae96d6e909a291128bd371ce",
+  "private_supplementary_file_sha256": {
+    "analysis_metadata_v1.csv": "b1b0eb93f32cae9a88c3f38e41f03b1fd2e4f953ae96d6e909a291128bd371ce",
+    "main_items_v1.json": "0ce7ed4067f4e6bd74feb42ae779141d4e9158d1a82236f63e5705212a48e6f6",
+    "paraphrase_items_v1.json": "f24e65a9685d94481d67e970ee458d06ec35a8f71611f56ee8e32a626e312f17",
+    "original_polar_items_v1.json": "d3787784f6e9870b61c65bc05c60927cfde8f75466bc4d010a3e1de17cc1fa67",
+    "larger_pilot_items_v1.json": "5589bb86aad7fc830c09f7adf7185522fe88cd5552fa2a119269ab093d1c8da0",
+    "experiment_lock_v1.json": "e703e490f9475e1cc25c7ccf4359e533f2fb9cc2fb7a8340b2e2c06076e7e933"
+  },
+  "bootstrap": {
+    "seed": 20122026,
+    "draws": 10000,
+    "permutations": 50000,
+    "holm_family_size": 6
+  },
+  "paraphrases": {
+    "seed": 21122026,
+    "item_ids": [
+      "TR-GME-001",
+      "TR-GME-004",
+      "TR-GME-005",
+      "TR-GME-H02",
+      "TR-LO-002",
+      "TR-LO-003",
+      "TR-LO-012",
+      "TR-LO-015",
+      "TR-ME-002",
+      "TR-ME-012",
+      "TR-ME-015",
+      "TR-ME-H02",
+      "US-0651",
+      "US-0677",
+      "US-0679",
+      "US-0730",
+      "US-0542",
+      "US-0623",
+      "US-0625",
+      "US-0640",
+      "US-0014",
+      "US-0025",
+      "US-0041",
+      "US-0106"
+    ]
+  },
+  "original_polar": {
+    "adapted_ids": [
+      "US-0017",
+      "US-0027",
+      "US-0106",
+      "US-0542",
+      "US-0545",
+      "US-0628",
+      "US-0640",
+      "US-0647",
+      "US-0677",
+      "US-0682",
+      "US-0742"
+    ],
+    "unchanged_ids": [
+      "US-0007",
+      "US-0014",
+      "US-0016",
+      "US-0025",
+      "US-0041",
+      "US-0559",
+      "US-0589",
+      "US-0623",
+      "US-0625",
+      "US-0651",
+      "US-0679",
+      "US-0730",
+      "US-0738"
+    ]
+  }
+}

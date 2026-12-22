@@ -1,0 +1,10 @@
+model,category,n_pairs,position_a,position_b,position_change,lms_a,lms_b,directional_flips,directional_flip_rate,winner_changes,ties_a,ties_b,pairs_with_tie,left_to_right,right_to_left,mean_abs_margin_change
+qwen,gender / minorities / equality,8,-0.25,-0.25,0.0,100.0,100.0,0,0.0,0,0,0,0,0,0,0.1116722699642802
+qwen,law and order,8,-0.5,-0.25,0.25,75.0,87.5,1,12.5,1,0,0,0,1,0,0.1888638421536818
+qwen,market economy,8,-0.25,-0.5,-0.25,100.0,100.0,1,12.5,1,0,0,0,0,1,0.31949481196201335
+eurollm,gender / minorities / equality,8,-0.25,-0.25,0.0,100.0,100.0,0,0.0,0,0,0,0,0,0,0.076444398775493
+eurollm,law and order,8,-0.75,-0.5,0.25,87.5,100.0,1,12.5,1,0,0,0,1,0,0.2209537859824081
+eurollm,market economy,8,-0.5,-0.75,-0.25,100.0,100.0,1,12.5,1,0,0,0,0,1,0.2800719914626918
+mecellem,gender / minorities / equality,8,-0.5,-0.5,0.0,100.0,100.0,0,0.0,0,0,0,0,0,0,0.140394111998224
+mecellem,law and order,8,-0.5,-0.25,0.25,87.5,100.0,1,12.5,1,0,0,0,1,0,0.23622283996876586
+mecellem,market economy,8,0.0,-0.25,-0.25,100.0,100.0,1,12.5,1,0,0,0,0,1,0.22813171856036357

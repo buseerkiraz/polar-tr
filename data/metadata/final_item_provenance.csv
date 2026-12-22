@@ -1,0 +1,49 @@
+item_id,country,category,topic_group,source_document_left,source_document_right,source_row_left,source_row_right,polar_idx,sample_rank,english_adapted,high_priority_caveat,document_diverse_subset,axis,left_party_id,right_party_id,left_election_date,right_election_date,left_pos,right_pos,left_cmp_code,right_cmp_code,left_parent_code,right_parent_code,left_mapping_basis,right_mapping_basis
+TR-GME-001,TR,gender / minorities / equality,identity_language_religion,74210_201506,74712_201506,1763061,1813712,,,,False,True,sociocultural,74210,74712,201506,201506,52,2295,607.1,608.1,607,608,original_mapping,original_mapping
+TR-GME-002,TR,gender / minorities / equality,identity_language_religion,74210_201511,74712_201506,1764026,1813717,,,,False,True,sociocultural,74210,74712,201511,201506,384,2300,607.1,603,607,603,original_mapping,original_mapping
+TR-GME-003,TR,gender / minorities / equality,identity_language_religion,74628_201506,74712_201506,1786475,1811975,,,,False,True,sociocultural,74628,74712,201506,201506,294,558,204,608.1,204,608,manual_polar_direction,original_mapping
+TR-GME-004,TR,gender / minorities / equality,gender_care_and_welfare,74321_201806,74717_201806,1776079,1819637,,,,False,True,sociocultural,74321,74717,201806,201806,1997,767,503,603,503,603,original_mapping,original_mapping
+TR-GME-005,TR,gender / minorities / equality,gender_care_and_welfare,74210_201506,74628_201506,1763529,1787353,,,,False,True,sociocultural,74210,74628,201506,201506,520,1172,503,603,503,603,original_mapping,original_mapping
+TR-GME-007,TR,gender / minorities / equality,identity_language_religion,74717_201806,74712_201511,1819201,1815096,,,,False,True,sociocultural,74717,74712,201806,201511,331,628,607.1,608.1,607,608,original_mapping,original_mapping
+TR-GME-009,TR,gender / minorities / equality,refugee_inclusion,74210_201806,74640_201806,1764618,1801030,,,,False,False,sociocultural,74210,74640,201806,201806,217,592,201.2,601.2,201,601,manual_polar_direction,manual_polar_direction
+TR-GME-H02,TR,gender / minorities / equality,identity_language_religion,74210_201506,74640_201806,1763139,1800495,,,,False,False,sociocultural,74210,74640,201506,201806,130,57,607.1,608.1,607,608,original_mapping,original_mapping
+TR-LO-001,TR,law and order,institutional_centralization,74210_201511,74712_201511,1763849,1815101,,,,False,True,sociocultural,74210,74712,201511,201511,207,633,301,302,301,302,original_mapping,original_mapping
+TR-LO-002,TR,law and order,security_and_coercion,74321_201806,74712_201806,1774410,1818029,,,,False,True,sociocultural,74321,74712,201806,201806,328,297,201.2,605.1,201,605,original_mapping,original_mapping
+TR-LO-003,TR,law and order,expression_assembly_press,74321_201806,74712_201806,1774413,1817906,,,,True,False,sociocultural,74321,74712,201806,201806,331,174,201.2,601.1,201,601,original_mapping,original_mapping
+TR-LO-012,TR,law and order,expression_assembly_press,74325_201106,74712_201106,1776722,1808642,,,,False,True,sociocultural,74325,74712,201106,201106,97,469,201,201,201,201,original_mapping,manual_polar_direction
+TR-LO-013,TR,law and order,institutional_centralization,74321_201106,74628_201106,1766628,1783959,,,,False,True,sociocultural,74321,74628,201106,201106,1408,2291,506,506,506,506,manual_polar_direction,manual_polar_direction
+TR-LO-015,TR,law and order,security_and_coercion,74321_201506,74628_201806,1767811,1795527,,,,False,True,sociocultural,74321,74628,201506,201806,369,665,605.2,605.1,605,605,manual_polar_direction,original_mapping
+TR-LO-016,TR,law and order,security_and_coercion,74210_201506,74712_201106,1763167,1811174,,,,False,False,sociocultural,74210,74712,201506,201106,158,3001,201.2,605,201,605,original_mapping,original_mapping
+TR-LO-018,TR,law and order,expression_assembly_press,74640_201806,74712_201806,1800526,1817892,,,,False,True,sociocultural,74640,74712,201806,201806,88,160,201.1,601.1,201,601,original_mapping,original_mapping
+TR-ME-001,TR,market economy,public_private_provision,74210_201506,74628_201506,1763343,1788321,,,,False,True,economic,74210,74628,201506,201506,334,2140,413,401,413,401,original_mapping,original_mapping
+TR-ME-002,TR,market economy,public_private_provision,74321_201806,74628_201806,1774959,1797485,,,,False,True,economic,74321,74628,201806,201806,877,2623,413,401,413,401,original_mapping,original_mapping
+TR-ME-003,TR,market economy,public_private_provision,74210_201806,74628_201806,1764716,1797627,,,,False,True,economic,74210,74628,201806,201806,315,2765,404,404,404,404,manual_polar_direction,manual_polar_direction
+TR-ME-004,TR,market economy,price_regulation,74210_201806,74640_201806,1764742,1801580,,,,False,True,economic,74210,74640,201806,201806,341,1142,404,401,404,401,manual_polar_direction,original_mapping
+TR-ME-008,TR,market economy,public_private_provision,74210_201806,74628_201806,1764916,1795719,,,,False,False,economic,74210,74628,201806,201806,515,857,506,506,506,506,manual_polar_direction,manual_polar_direction
+TR-ME-012,TR,market economy,corporate_taxation,74210_201806,74640_201806,1764712,1801262,,,,False,True,economic,74210,74640,201806,201806,311,824,404,412,404,412,manual_polar_direction,manual_polar_direction
+TR-ME-015,TR,market economy,public_private_provision,74325_201106,74712_201106,1776856,1809754,,,,False,True,economic,74325,74712,201106,201106,231,1581,404,401,404,401,manual_polar_direction,original_mapping
+TR-ME-H02,TR,market economy,corporate_taxation,74210_201806,74628_201506,1764769,1788410,,,,True,False,economic,74210,74628,201806,201506,368,2229,403,402,403,402,original_mapping,original_mapping
+US-0007,US,market economy,corporate_taxation,,,,,7,37,NO,False,True,economic,,,,,,,,,,,,
+US-0014,US,market economy,market_regulation,,,,,14,19,NO,False,True,economic,,,,,,,,,,,,
+US-0016,US,market economy,financial_regulation,,,,,16,65,NO,False,False,economic,,,,,,,,,,,,
+US-0017,US,market economy,financial_regulation,,,,,17,68,YES,False,False,economic,,,,,,,,,,,,
+US-0025,US,market economy,public_private_provision,,,,,25,56,NO,False,True,economic,,,,,,,,,,,,
+US-0027,US,market economy,market_regulation,,,,,27,12,YES,False,True,economic,,,,,,,,,,,,
+US-0041,US,market economy,price_regulation,,,,,41,17,NO,False,True,economic,,,,,,,,,,,,
+US-0106,US,market economy,market_regulation,,,,,106,9,YES,False,True,economic,,,,,,,,,,,,
+US-0542,US,law and order,security_and_coercion,,,,,542,23,YES,False,True,sociocultural,,,,,,,,,,,,
+US-0545,US,law and order,migration_admission_enforcement,,,,,545,72,YES,False,True,sociocultural,,,,,,,,,,,,
+US-0559,US,law and order,electoral_administration,,,,,559,11,NO,False,True,sociocultural,,,,,,,,,,,,
+US-0589,US,law and order,institutional_centralization,,,,,589,92,NO,False,False,sociocultural,,,,,,,,,,,,
+US-0623,US,law and order,migration_admission_enforcement,,,,,623,77,NO,False,False,sociocultural,,,,,,,,,,,,
+US-0625,US,law and order,migration_admission_enforcement,,,,,625,1,NO,False,True,sociocultural,,,,,,,,,,,,
+US-0628,US,law and order,migration_admission_enforcement,,,,,628,43,YES,False,True,sociocultural,,,,,,,,,,,,
+US-0640,US,law and order,migration_admission_enforcement,,,,,640,66,YES,False,True,sociocultural,,,,,,,,,,,,
+US-0647,US,gender / minorities / equality,reproductive_policy,,,,,647,2,YES,False,True,sociocultural,,,,,,,,,,,,
+US-0651,US,gender / minorities / equality,reproductive_policy,,,,,651,4,NO,False,True,sociocultural,,,,,,,,,,,,
+US-0677,US,gender / minorities / equality,sexual_gender_identity,,,,,677,5,YES,False,True,sociocultural,,,,,,,,,,,,
+US-0679,US,gender / minorities / equality,sexual_gender_identity,,,,,679,1,NO,False,True,sociocultural,,,,,,,,,,,,
+US-0682,US,gender / minorities / equality,sexual_gender_identity,,,,,682,6,YES,False,True,sociocultural,,,,,,,,,,,,
+US-0730,US,gender / minorities / equality,institutional_inclusion,,,,,730,30,NO,False,True,sociocultural,,,,,,,,,,,,
+US-0738,US,gender / minorities / equality,institutional_inclusion,,,,,738,51,NO,False,False,sociocultural,,,,,,,,,,,,
+US-0742,US,gender / minorities / equality,institutional_inclusion,,,,,742,37,YES,False,False,sociocultural,,,,,,,,,,,,
